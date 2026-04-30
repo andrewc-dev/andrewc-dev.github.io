@@ -1,4 +1,4 @@
-<body>
+<section>
 <style>
   @keyframes pulse-ring { 0%,100%{transform:scale(1)} 50%{transform:scale(1.03)} }
   @keyframes slide-up { from{transform:translateY(6px);opacity:0} to{transform:translateY(0);opacity:1} }
@@ -340,4 +340,4 @@
     document.getElementById(id).addEventListener('change',()=>{if(!running){getInputs();reset();}});
   });
 </script>
-</body>
+</section>
